@@ -1,1 +1,3 @@
-# Movimientos-a-largo-plazo-de-los-precios-y-la-producci-n
+# Movimientos-a-largo-plazo-de-los-precios-y-la-producción
+Examinando la evolución de la producción global o de producciones particulares a largo plazo, nos damos cuenta de que el crecimiento ha sido continuo a pesar de la existencia de puntos de inflexión que separan las fases de aceleración de las fases de desaceleración. Más o menos rápido, y a través de las fluctuaciones de tipo Juglar y Kitchin, el aumento del volumen de producción ha sido un fenómeno continuo e irreversible.
+Examining the long-term evolution of overall or specific production reveals that growth has been continuous despite inflection points separating acceleration from deceleration phases. Through Juglar and Kitchin-type fluctuations, the increase in production volume has remained a continuous and irreversible phenomenon.
